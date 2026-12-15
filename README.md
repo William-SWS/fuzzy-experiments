@@ -22,7 +22,7 @@ Os dois usam as mesmas funções de pertinência de entrada e a mesma base de 9 
 - [x] (j) Entradas fora do universo
 - [x] Conclusão sobre o controle da válvula
 - [x] Slides
-- [ ] Teste no Google Colab
+- [x] Teste no Google Colab
 
 ## Resultados e conclusão
 
