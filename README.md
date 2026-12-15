@@ -1,6 +1,5 @@
 # Sistemas fuzzy para a vazão de uma caldeira
 
-> 🚧 **Quase pronto para entrega.** O notebook (itens a–j e conclusão) e os slides (versão enxuta de 6 páginas e versão completa de 11 páginas, template UECE) estão concluídos; faltam o teste final no Google Colab e a publicação/entrega no Classroom.
 
 Trabalho acadêmico de sistemas fuzzy. A partir da **temperatura** (800 a 1200 °C) e da **pressão** (4 a 12 atm), estima a **vazão** de saída de uma caldeira (0 a 3 m³/s) e avalia se esse mapeamento serve para controlar a válvula.
 
